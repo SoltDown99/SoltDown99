@@ -83,8 +83,8 @@ Proyectos a medida para clientes, en repositorios privados:
 ## 📊 Actividad
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SoltDown99&show_icons=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoltDown99&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Lenguajes más usados" />
+  <img height="165" src="https://stats-koda-hub.vercel.app/api?username=SoltDown99&show_icons=true&include_all_commits=true&count_private=true&hide=stars,prs,issues,contribs&locale=es&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=38bdf8&text_color=d4d4d4&ring_color=22c55e" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://stats-koda-hub.vercel.app/api/top-langs/?username=SoltDown99&layout=donut&langs_count=6&hide=javascript,css,hack&locale=es&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=d4d4d4" alt="Lenguajes más usados" />
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
